@@ -19,9 +19,10 @@ dependencies {
     implementation("org.slf4j:slf4j-api:2.0.20")
     // network
     api("org.apache.mina:mina-core:2.2.10")
-    implementation("com.sun.mail:jakarta.mail:2.0.2")
+    api("jakarta.mail:jakarta.mail-api:2.1.5")
     // test
     testImplementation("junit:junit:4.13.2")
+    testImplementation("org.eclipse.angus:angus-mail:2.0.5")
     // logging
     testRuntimeOnly("ch.qos.logback:logback-classic:1.6.10")
 }
